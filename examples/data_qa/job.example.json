@@ -1,0 +1,28 @@
+{
+  "question": "List the demo order identifiers.",
+  "request_id": "demo-request-1",
+  "session_id": "demo-session-1",
+  "subject": "demo-user",
+  "department_id": "demo-department",
+  "company_scope": "DEMO",
+  "runtime": "read-only-runtime.json",
+  "query_contract": "order-query-contract.json",
+  "parameters": {"org": "DEMO"},
+  "knowledge_request": {
+    "database": "shared-knowledge.sqlite",
+    "terms": ["order code"],
+    "source_id": "demo-source",
+    "organization": "DEMO",
+    "schema_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "on_date": "2026-12-08",
+    "scope": ["field:order_number"]
+  },
+  "output": "results",
+  "max_rows": 20,
+  "model": {
+    "workspace": "model-workspace",
+    "codex_home": "codex-home",
+    "name": "replace-with-configured-model",
+    "reasoning_effort": "low"
+  }
+}

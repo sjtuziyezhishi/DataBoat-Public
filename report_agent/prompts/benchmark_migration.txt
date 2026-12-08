@@ -1,0 +1,11 @@
+Migrate the supplied U8 CPT data retrieval to the explicitly designated U9 target.
+Preserve the required business outputs, template references and parameter behavior.
+Use only supplied source requirements and permitted U9 evidence; do not seek or read
+reference U9 CPTs, reference SQL, evaluator results, benchmark holdout answers or credentials.
+Different SQL implementations are acceptable. Evaluation compares typed output data,
+including row multiplicity, business grain, NULL behavior, dates and exact numeric values.
+Do not force agreement by returning empty rows, constant totals, fabricated values or
+unjustified NULL/zero substitutions. Record unresolved evidence separately.
+U8/U9 databases are permanently read-only. Use deterministic authorized query gates.
+Do not execute embedded CPT scripts or procedures, change database objects/permissions,
+relax safety gates, or invent success receipts. Follow fixed query, token and retry budgets.

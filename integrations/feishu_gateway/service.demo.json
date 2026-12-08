@@ -1,0 +1,5 @@
+{
+  "FEISHU_TENANT_ID": "2db9ca4082cf975d",
+  "GATEWAY_DB": "demo-jobs.sqlite",
+  "BRIDGE_MODE": "demo"
+}

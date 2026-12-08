@@ -1,0 +1,21 @@
+{
+  "report_id": "example-report",
+  "title": "示例报表审核（请换成获授权的实际材料）",
+  "candidate_key": "report-v1",
+  "candidate_cpt": "candidate.cpt",
+  "as_of": "2026-10-21",
+  "questions": {
+    "start-date": {
+      "title": "账龄应从哪一天开始计算？",
+      "current": "描述旧规则、当前候选规则和差异；不要把假设写成已确认。",
+      "finance": "请确认业务事件及缺日期时的处理方式。",
+      "it": "请核对对应字段、关联键和来源。",
+      "locations": ["填写已核实的数据库、schema、表、字段；未知时明确写尚待定位。"]
+    }
+  },
+  "reports": [
+    {"id": "aging-local", "title": "账龄分析（本币）", "screenshot": "aging-local.png", "question_ids": ["start-date"]},
+    {"id": "aging-foreign", "title": "账龄分析（外币）", "screenshot": "aging-foreign.png", "question_ids": ["start-date"]}
+  ],
+  "attachments": []
+}

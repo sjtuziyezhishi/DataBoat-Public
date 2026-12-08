@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WorkBook releaseVersion="11.5.0">
+  <TableDataMap>
+    <TableData name="receivables">
+      <Query>SELECT c.id, r.amount FROM demo_legacy.dbo.receivables r JOIN demo_legacy.dbo.customer c ON c.id = r.customer_id WHERE r.month = ${month}</Query>
+    </TableData>
+    <TableData name="month_parameter">
+      <Parameters><Parameter name="month"/></Parameters>
+    </TableData>
+  </TableDataMap>
+</WorkBook>

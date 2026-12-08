@@ -1,0 +1,5 @@
+pytest>=8,<10
+pytest-subtests>=0.14,<1
+# Offline ontology/config tests; model weights and ONNX services are not needed.
+numpy>=2.2,<3
+PyYAML>=6.0,<7

@@ -1,0 +1,10 @@
+[
+  {"FullName":"UFIDA.U9.Test.StatusEnum","IsEntity":false,"IsEnumType":true,"Attributes":[]},
+  {"FullName":"UFIDA.U9.AR.DemoReceivable","DisplayName":"应收单","ComponentName":"AR","DefaultTableName":"AR_DemoReceivable","IsEntity":true,"Attributes":[
+    {"Name":"Customer","DisplayName":"客户","DefaultColumnName":"Customer_ID","DataTypeKey":{"Name":"Customer","FullName":"UFIDA.U9.Sample.Customer"}},
+    {"Name":"DueDate","DisplayName":"到期日期","DataTypeKey":{"Name":"DateTime","FullName":"System.DateTime"}}
+  ]},
+  {"FullName":"UFIDA.U9.Sample.Customer","DisplayName":"客户","ComponentName":"CBO","IsEntity":true,"Attributes":[
+    {"Name":"Name","DisplayName":"名称","DataTypeKey":{"Name":"String","FullName":"System.String"}}
+  ]}
+]

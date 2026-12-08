@@ -1,0 +1,16 @@
+{
+  "requirement": "requirement.json",
+  "index": "index.json",
+  "runtime": "runtime.json",
+  "confirmation_db": "confirmations.sqlite",
+  "output": "runs",
+  "parameters": {"organization": "DEMO"},
+  "max_rows": 1000,
+  "table_budget": 20,
+  "max_schema_records": 5000,
+  "presentation": {
+    "title": "合成订单需求示例（非企业报表）",
+    "columns": [{"name": "order_number", "label": "订单号"}, {"name": "amount", "label": "金额", "decimals": 2}],
+    "charts": [{"kind": "bar", "dimension": "order_number", "metric": "amount"}]
+  }
+}

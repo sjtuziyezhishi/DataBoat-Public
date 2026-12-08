@@ -1,0 +1,14 @@
+{
+  "application_guard_required": true,
+  "profiles": [
+    {
+      "id": "demo-source",
+      "alias": "DEMO_READONLY",
+      "host": "db.example.test",
+      "port": 1433,
+      "database": "REPLACE_WAREHOUSE_DATABASE",
+      "credential_file": "/path/to/private/source-auth.json",
+      "identity_mode": "strict_reader"
+    }
+  ]
+}

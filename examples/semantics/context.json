@@ -1,0 +1,8 @@
+{
+  "terms": ["order code"],
+  "source_id": "demo-source",
+  "organization": "DEMO",
+  "schema_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "on_date": "2026-12-08",
+  "scope": ["field:order_number"]
+}

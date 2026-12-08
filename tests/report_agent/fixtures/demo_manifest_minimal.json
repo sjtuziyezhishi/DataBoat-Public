@@ -1,0 +1,1 @@
+{"manifest_version":1,"report_id":"demo-receivables","source_sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","datasets":[{"name":"应收账龄","kind":"sql","parameters":["dates"],"table_refs":["demo_legacy.dbo.demo_receivables","dbo.Customer"],"query_sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"}]}

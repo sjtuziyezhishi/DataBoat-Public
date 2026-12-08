@@ -1,0 +1,13 @@
+{
+  "entry_id": "demo-order-code",
+  "term": "order code",
+  "kind": "term",
+  "source_id": "demo-source",
+  "organization": "DEMO",
+  "schema_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "valid_from": "2020-01-01",
+  "valid_until": "2099-12-31",
+  "scope": ["field:order_number"],
+  "raw_feedback_refs": ["SYNTHETIC:example-feedback:order-code"],
+  "content": {"rule": "Preserve the hyphens in synthetic order identifiers."}
+}

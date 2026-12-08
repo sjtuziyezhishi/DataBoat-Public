@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "report_id": "example-orders",
+  "revision_id": "r1",
+  "parent_revision_id": null,
+  "title": "合成订单需求示例（非企业报表）",
+  "grain": "one row per order",
+  "fields": [
+    {"id": "order_number", "label": "订单号", "meaning": "业务单据编号"},
+    {"id": "amount", "label": "金额", "meaning": "该订单金额"}
+  ],
+  "scope": {"organization": {"state": "unknown", "value": null}},
+  "parameters": [{"name": "organization", "type": "text"}],
+  "metrics": [],
+  "unknowns": ["待业务人员确认组织范围，待IT确认物理取数与关联。"]
+}

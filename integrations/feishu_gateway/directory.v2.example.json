@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "source": "authoritative_directory",
+  "user_id_type": "open_id",
+  "mapping_version": null,
+  "admin_version": null,
+  "valid_until": null,
+  "people": [],
+  "companies": {},
+  "departments": {},
+  "admins": []
+}

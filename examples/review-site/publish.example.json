@@ -1,0 +1,7 @@
+{
+  "config": "inputs/config.json",
+  "runtime_config": "private/runtime.json",
+  "output": "releases/example-r1",
+  "iteration": 1,
+  "port": 8765
+}

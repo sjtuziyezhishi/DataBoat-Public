@@ -1,0 +1,26 @@
+{
+  "report_id": "replace-with-stable-report-id",
+  "source_cpt": "source.cpt",
+  "source_sha256": "replace-with-source-file-sha256",
+  "evidence_index": "evidence-index.json",
+  "requirements_file": "requirements.md",
+  "human_guides_file": "human-guides.json",
+  "output": "runs/round-01",
+  "target_connection": "TARGET_READONLY",
+  "codex_home": "/path/to/codex-home",
+  "codex_executable": "/path/to/codex",
+  "architecture": "monolithic_c",
+  "preparation": "planner_direct",
+  "model": "gpt-6.1-sol",
+  "reasoning": "low",
+  "max_rows": 2000,
+  "retrieval_budget": 40,
+  "retry_budget": 1,
+  "timeout_seconds": 600,
+  "parameter_types": {
+    "dates": "date",
+    "code": "nvarchar(max)"
+  },
+  "table_budget": 20,
+  "max_schema_records": 5000
+}

@@ -1,0 +1,8 @@
+{
+  "FEISHU_TENANT_ID": "",
+  "FEISHU_DIRECTORY": "directory.json",
+  "GATEWAY_DB": "jobs.sqlite",
+  "BRIDGE_MODE": "mock",
+  "WENSHU_ROOT": "/path/to/compatible-qa-backend",
+  "MCP_OPEN_ID": ""
+}

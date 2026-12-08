@@ -1,0 +1,34 @@
+{
+  "root": "var/portal",
+  "workflow_mode": "excel_it",
+  "public_origin": "http://127.0.0.1:18871",
+  "secure_cookies": false,
+  "queue_limit": 4,
+  "max_tasks": 100,
+  "accounts": {
+    "replace-with-login-name": {
+      "role": "it",
+      "reviewer": "示例成员",
+      "salt": "replace-with-generated-salt",
+      "hash": "replace-with-generated-hash"
+    }
+  },
+  "profiles": {
+    "demo-source": {
+      "label": "注册来源示例",
+      "mode": "live",
+      "organization": "DEMO",
+      "max_rows": 20,
+      "index": "private/evidence-index.json",
+      "runtime": "private/read-only-runtime.json",
+      "discovery_runtime": "private/discovery-runtime.json",
+      "knowledge_db": "var/example-knowledge.sqlite",
+      "model": {
+        "name": "replace-with-configured-model",
+        "workspace": "private/model-workspace",
+        "codex_home": "private/codex-home",
+        "reasoning_effort": "low"
+      }
+    }
+  }
+}

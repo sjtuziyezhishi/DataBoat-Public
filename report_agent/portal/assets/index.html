@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DataBoat · 报表工作台</title><link rel="stylesheet" href="/assets/app.css"><link rel="stylesheet" href="/assets/prototype.css"><link rel="stylesheet" href="/assets/ui_flow.css"><script src="/assets/app.js" defer></script><script src="/assets/ui_flow.js" defer></script><script src="/assets/collaboration.js" defer></script></head>
+<body>
+<div id="toast" role="status" hidden></div>
+<section id="login" class="login-wrap">
+ <div class="login-story"><span class="brand-mark">D</span><span class="eyebrow">DATABOAT / REPORT WORKSPACE</span><h1>让业务需求，<br>成为一张清晰的报表。</h1><p>选定所需字段，核对候选方案，<br>把真实数据交付为可以查看、导出的 HTML。</p><div class="mini-flow"><span>需求</span><i>→</i><span>候选</span><i>→</i><span>确认</span><i>→</i><span>报表</span></div></div>
+ <form id="login-form" class="login-card"><span class="eyebrow">欢迎回到工作台</span><h2>登录 DataBoat</h2><p class="muted">使用项目管理员提供的独立角色账号</p><label>账号<input name="username" autocomplete="username" required placeholder="请输入你的项目账号"></label><label>密码<input name="password" type="password" autocomplete="current-password" required></label><button class="primary" type="submit">进入工作台 <span>→</span></button><p id="login-error" class="error"></p></form>
+</section>
+<div id="workspace" class="app" hidden>
+ <aside class="sidebar"><div class="brand">
+          <span class="logo">D</span>
+          <span class="brand-text">
+            <strong>DataBoat</strong>
+            <span>报表任务台</span>
+          </span>
+        </div><button id="new-task" class="primary">＋ 新建报表需求</button><div class="nav-label">工作空间</div><button id="overview" class="nav active">▦　全部报表 <span id="task-count">0</span></button><button id="my-space" class="nav">我的空间 · 待处理 <span id="my-issue-count">0</span></button><div class="sidebar-bottom"><span class="live-dot"></span> 持续在线的报表工作空间<p>需求、确认、生成与反馈<br>保存在服务端，可回来继续。</p><div id="identity"></div><button id="logout" class="text-button">退出登录</button></div></aside>
+ <main class="content"><div class="content-inner">
+  <header><div><span class="eyebrow">REQUIREMENTS → DATA → HTML</span><h1 id="page-title">报表工作空间</h1></div><div class="head-actions"><div class="role-switch" aria-label="工作视图"><button type="button" data-ui-view="user" class="active">用户</button><button type="button" data-ui-view="it">IT</button></div><button id="toggle-activity" type="button" class="secondary" aria-controls="activity-panel">隐藏通知</button><span id="connection-text" class="muted">已连接服务</span></div></header>
+  <section id="overview-panel"><div class="intro"><div><span class="tag">需求驱动 · 人机协作</span><h2>从所需字段出发，<br>交付可核对的 HTML 报表。</h2><p>候选先确认，生成有进度，结果和修改记录留在同一个工作空间。</p></div><div class="intro-flow"><b>01</b><span>描述需求</span><i>↓</i><b>02</b><span>核对候选</span><i>↓</i><b>03</b><span>生成与查看</span></div></div><div class="section-heading"><h2>全部报表</h2><span class="muted">任务状态自动更新</span></div><div id="task-list" class="task-grid"></div></section>
+  <section id="create-panel" class="card" hidden><div class="section-heading"><div><span class="eyebrow">NEW REPORT</span><h2 id="create-title">描述你的报表需求</h2></div><button id="cancel-create" class="text-button">返回工作空间</button></div><form id="create-form"><div class="form-grid"><label>报表标题<input name="title" required maxlength="200" placeholder="例如：采购订单明细"></label><label>数据来源<select name="profile_id" id="profile-select"></select></label></div><div id="profile-note" class="notice"></div><label>一行数据代表什么<input name="grain" required maxlength="200" value="每行一笔订单明细"></label><label>需要展示的字段<span class="muted">每行一个字段，可用“字段名 | 业务含义”补充说明</span><textarea name="fields" rows="6" required placeholder="订单号 | 采购订单的业务编号&#10;客户名称 | 对应的业务客户&#10;金额 | 订单金额"></textarea></label><label>筛选、口径与补充说明<textarea name="notes" rows="3" maxlength="10000" placeholder="说明日期范围、业务口径和希望看到的内容；不需要填写SQL。"></textarea></label><div class="form-footer"><span class="muted">提交后进入队列；企业来源会调用模型准备候选。</span><button type="submit" class="primary">提交需求，准备候选 →</button></div></form></section>
+  <section id="personal-panel" hidden><h2>我的空间</h2><div id="personal-content"></div></section>
+  <section id="detail-panel" hidden><button id="back" class="text-button">← 全部报表</button><div id="detail-content"></div></section>
+ </div></main>
+ <aside id="activity-panel" aria-label="通知与动态"><div class="activity-heading"><h2>通知与动态</h2><span id="activity-count" class="badge">0</span></div><p class="muted small">服务端记录 · 最近100条<br>保存反馈后，由操作员启动新版本。</p><div id="activity-feed" aria-live="polite"><p class="muted">正在读取动态…</p></div></aside>
+</div>
+</body></html>

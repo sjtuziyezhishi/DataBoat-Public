@@ -1,0 +1,11 @@
+{
+  "config": "inputs/config.json",
+  "runtime_config": "private/runtime.json",
+  "output": "releases/example-r2",
+  "iteration": 2,
+  "port": 8766,
+  "parent_sha256": "REPLACE_WITH_ACTUAL_PREVIOUS_REVIEW_CPT_SHA256",
+  "feedback_resolution": "feedback-workset/resolution.json",
+  "feedback_archive": "independent-feedback-archive",
+  "model_settings": "private/model-settings.json"
+}
