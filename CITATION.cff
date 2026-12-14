@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use DataBoat in your research, please cite this software."
+type: software
+title: "DataBoat: An Extensible, Semantic-Powered AI Workbench for Enterprise Data Tasks"
+authors:
+  - name: DataBoat contributors
+repository-code: https://github.com/sjtuziyezhishi/DataBoat-Public
+license: MIT

@@ -173,6 +173,20 @@ python -m core.semantics --db var/example-knowledge.sqlite retrieve --context ex
 
 [数据库结构说明](docs/DATABASE_STRUCTURE.md)列出了应用表和示例数据源。本地演练结果保存在 `var/`，正式配置、凭据和审核记录存放在私有目录。
 
+## 引用 DataBoat
+
+如果你的研究使用了 DataBoat，可将以下 BibTeX 条目加入参考文献库，或[下载 citation.bib](citation.bib)。
+
+```bibtex
+@misc{databoat2026,
+  author       = {{DataBoat contributors}},
+  title        = {{DataBoat}: An Extensible, Semantic-Powered {AI} Workbench for Enterprise Data Tasks},
+  year         = {2026},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/sjtuziyezhishi/DataBoat-Public}
+}
+```
+
 ---
 
 <p align="center">Copyright © 2026 DataBoat contributors</p>
