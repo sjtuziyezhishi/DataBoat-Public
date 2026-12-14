@@ -1,4 +1,11 @@
-# DataBoat
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/previews/databoat-logo.png">
+    <img src="docs/images/databoat-logo.png" width="370" alt="DataBoat">
+  </picture>
+</h1>
+
+<p align="center"><strong>An Extensible, Semantic-Powered AI Workbench for Enterprise Data Tasks</strong></p>
 
 DataBoat 面向企业报表迁移、新报表制作和智能问数。团队将字段含义、计算口径和适用范围保存在共享语义库里，三个工作流按各自的任务范围复用。使用人可以查看取数依据、确认业务口径，并在审核后继续迭代。
 
@@ -12,7 +19,43 @@ DataBoat 面向企业报表迁移、新报表制作和智能问数。团队将�
 | 智能问数 | 使用自然语言提问，按已登记的身份、范围和查询契约只读取数。可独立执行，也可通过飞书网关接入受信问数后端。 | 问数答案、查询结果和来源回执 |
 | U8 → U9 报表迁移 | 读取原 CPT 的数据集和参数，准备 U9 结构与业务证据，生成候选，再提交独立的审核轮次。 | 新 CPT、未决项和逐轮审核记录 |
 
+<details>
+<summary>查看三个工作流的图解</summary>
+
+#### Excel → HTML 报表
+
+![从字段需求出发，审核字段映射和取数口径，再用只读快照生成交互式 HTML 报表](docs/images/workflows/html-reports.png)
+
+#### 智能问数
+
+![从自然语言问题中识别业务术语和范围，执行只读查询并返回结果与依据](docs/images/workflows/data-qa.png)
+
+#### U8 → U9 报表迁移
+
+![提取 U8 报表需求，映射 U9 数据源，生成查询并根据审核意见修订候选报表](docs/images/workflows/report-migration.png)
+
+</details>
+
 ## 系统架构
+
+![DataBoat 架构：三个应用共享企业语义库和执行工具，经过核实的反馈按适用范围更新语义库](docs/images/system-architecture.png)
+
+三个应用共享业务术语、来源映射和执行工具。新增应用可以复用这些能力，再定义自己的输入、核验步骤和交付格式。
+
+### 企业语义库
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/previews/semantic-library.png">
+    <img src="docs/images/semantic-library.png" width="900" alt="业务目录、U9 数据映射和报表定义关联到来源证据，并按版本记录知识的使用情况">
+  </picture>
+</p>
+
+以应收账龄为例，财务确认从哪一天开始计算，IT 核对日期对应的字段和关联条件。语义库把这些定义与适用范围、来源和版本一起保存。应用按主题、范围和生效日期检索，并记录本次使用的版本。
+
+图中的 56 个主题、79 个数据对象、1,626 个映射列和 52 条报表定义来自论文案例。公开仓库提供[合成示例](examples/semantics/)，不包含企业原始数据。
+
+### 任务与数据流
 
 ![系统架构](docs/diagrams/architecture.svg)
 
