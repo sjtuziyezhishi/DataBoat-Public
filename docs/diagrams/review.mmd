@@ -1,0 +1,7 @@
+flowchart LR
+    DRAFT["生成候选与未决项"] --> REVIEW["人工核对当前版本"]
+    REVIEW -->|确认| RELEASE["保存本版验收记录"]
+    REVIEW -->|需修改| FEEDBACK["保存意见与候选指纹"]
+    FEEDBACK --> NEXT["生成下一版"]
+    NEXT --> DRAFT
+    FEEDBACK -.->|明确且经复核的业务定义| KNOWLEDGE["按范围采用到语义库"]

@@ -14,70 +14,17 @@ DataBoat 面向企业报表迁移、新报表制作和智能问数。团队将�
 
 ## 系统架构
 
-```mermaid
-flowchart TB
-    subgraph inputs["任务入口"]
-        EXCEL["Excel 字段需求"]
-        QUESTION["自然语言问题"]
-        CPT["U8 CPT"]
-    end
+![系统架构](docs/diagrams/architecture.svg)
 
-    subgraph applications["应用工作流"]
-        PORTAL["HTML 工作台<br/>候选字段与人工标注"]
-        QA["智能问数<br/>身份和已登记查询契约"]
-        MIGRATION["CPT 迁移<br/>证据准备与候选生成"]
-    end
-
-    subgraph shared["共享能力"]
-        EVIDENCE["注册目录与结构证据"]
-        SEMANTICS["版本化语义库"]
-        READONLY["只读查询校验与执行"]
-    end
-
-    subgraph deliverables["交付与核对"]
-        HTML["HTML / CSV 快照"]
-        ANSWER["问数结果与回执"]
-        REVIEW["U9 CPT 与逐轮审核"]
-    end
-
-    EXCEL --> PORTAL
-    QUESTION --> QA
-    CPT --> MIGRATION
-    PORTAL --> HTML
-    QA --> ANSWER
-    MIGRATION --> REVIEW
-    PORTAL -.-> EVIDENCE
-    MIGRATION -.-> EVIDENCE
-    PORTAL -.-> SEMANTICS
-    QA -.-> SEMANTICS
-    MIGRATION -.-> SEMANTICS
-    PORTAL -.-> READONLY
-    QA -.-> READONLY
-    MIGRATION -.-> READONLY
-
-    classDef input fill:#E8F1FF,color:#163A64,stroke:#83A9D6
-    classDef app fill:#E6F5EF,color:#154B3D,stroke:#69AB98
-    classDef resource fill:#F0EDFA,color:#473771,stroke:#A492CD
-    classDef result fill:#FFF4DB,color:#5C421C,stroke:#D5AE63
-    class EXCEL,QUESTION,CPT input
-    class PORTAL,QA,MIGRATION app
-    class EVIDENCE,SEMANTICS,READONLY resource
-    class HTML,ANSWER,REVIEW result
-```
+[查看图源（Mermaid）](docs/diagrams/architecture.mmd)
 
 实线表示任务与交付方向，虚线表示执行期间复用的能力。飞书网关负责接收事件、映射身份和投递消息，按部署配置调用受信问数后端。迁移的只读执行核验按具体任务配置运行。
 
 ### 反馈如何进入下一版
 
-```mermaid
-flowchart LR
-    DRAFT["生成候选与未决项"] --> REVIEW["人工核对当前版本"]
-    REVIEW -->|确认| RELEASE["保存本版验收记录"]
-    REVIEW -->|需修改| FEEDBACK["保存意见与候选指纹"]
-    FEEDBACK --> NEXT["生成下一版"]
-    NEXT --> DRAFT
-    FEEDBACK -.->|明确且经复核的业务定义| KNOWLEDGE["按范围采用到语义库"]
-```
+![反馈与版本迭代](docs/diagrams/review.svg)
+
+[查看图源（Mermaid）](docs/diagrams/review.mmd)
 
 候选、反馈和验收分别记录。下一版可使用上一版的明确意见，并保留自己的候选指纹与验收状态。
 

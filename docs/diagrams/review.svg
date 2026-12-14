@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" font-family="Microsoft YaHei, sans-serif" font-size="18" text-anchor="middle" fill="#132e46">
+<title>反馈与版本迭代</title>
+<rect width="100%" height="100%" rx="12" fill="#fafcfe"/>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#486779"/></marker></defs>
+<rect x="10" y="30" width="280" height="70" rx="9" fill="#e6f5ef"/>
+<text x="150" y="71" font-weight="700">生成候选与未决项</text>
+<path d="M290 65H340" stroke="#486779" stroke-width="2" fill="none"  marker-end="url(#arr)"/>
+<rect x="340" y="30" width="230" height="70" rx="9" fill="#fff4db"/>
+<text x="455" y="71" font-weight="700">人工核对当前版本</text>
+<path d="M570 65H690" stroke="#486779" stroke-width="2" fill="none"  marker-end="url(#arr)"/>
+<text x="630" y="53" font-weight="400">确认</text>
+<rect x="690" y="30" width="260" height="70" rx="9" fill="#e6f5ef"/>
+<text x="820" y="71" font-weight="700">保存本版验收记录</text>
+<path d="M455 100V184" stroke="#486779" stroke-width="2" fill="none"  marker-end="url(#arr)"/>
+<text x="500" y="148" font-weight="400">需修改</text>
+<rect x="340" y="184" width="230" height="70" rx="9" fill="#e8f1ff"/>
+<text x="455" y="225" font-weight="700">保存意见与候选指纹</text>
+<path d="M340 219H290" stroke="#486779" stroke-width="2" fill="none"  marker-end="url(#arr)"/>
+<rect x="10" y="184" width="280" height="70" rx="9" fill="#e6f5ef"/>
+<text x="150" y="225" font-weight="700">生成下一版</text>
+<path d="M150 184V100" stroke="#486779" stroke-width="2" fill="none"  marker-end="url(#arr)"/>
+<path d="M570 219H690" stroke="#486779" stroke-width="2" fill="none" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<rect x="690" y="184" width="260" height="70" rx="9" fill="#f0edfa"/>
+<text x="820" y="215" font-weight="700">明确且经复核的业务定义</text>
+<text x="820" y="240" font-weight="400">按范围采用到语义库</text>
+</svg>

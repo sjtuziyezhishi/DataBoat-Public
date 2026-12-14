@@ -1,0 +1,48 @@
+flowchart TB
+    subgraph inputs["任务入口"]
+        EXCEL["Excel 字段需求"]
+        QUESTION["自然语言问题"]
+        CPT["U8 CPT"]
+    end
+
+    subgraph applications["应用工作流"]
+        PORTAL["HTML 工作台<br/>候选字段与人工标注"]
+        QA["智能问数<br/>身份和已登记查询契约"]
+        MIGRATION["CPT 迁移<br/>证据准备与候选生成"]
+    end
+
+    subgraph shared["共享能力"]
+        EVIDENCE["注册目录与结构证据"]
+        SEMANTICS["版本化语义库"]
+        READONLY["只读查询校验与执行"]
+    end
+
+    subgraph deliverables["交付与核对"]
+        HTML["HTML / CSV 快照"]
+        ANSWER["问数结果与回执"]
+        REVIEW["U9 CPT 与逐轮审核"]
+    end
+
+    EXCEL --> PORTAL
+    QUESTION --> QA
+    CPT --> MIGRATION
+    PORTAL --> HTML
+    QA --> ANSWER
+    MIGRATION --> REVIEW
+    PORTAL -.-> EVIDENCE
+    MIGRATION -.-> EVIDENCE
+    PORTAL -.-> SEMANTICS
+    QA -.-> SEMANTICS
+    MIGRATION -.-> SEMANTICS
+    PORTAL -.-> READONLY
+    QA -.-> READONLY
+    MIGRATION -.-> READONLY
+
+    classDef input fill:#E8F1FF,color:#163A64,stroke:#83A9D6
+    classDef app fill:#E6F5EF,color:#154B3D,stroke:#69AB98
+    classDef resource fill:#F0EDFA,color:#473771,stroke:#A492CD
+    classDef result fill:#FFF4DB,color:#5C421C,stroke:#D5AE63
+    class EXCEL,QUESTION,CPT input
+    class PORTAL,QA,MIGRATION app
+    class EVIDENCE,SEMANTICS,READONLY resource
+    class HTML,ANSWER,REVIEW result
