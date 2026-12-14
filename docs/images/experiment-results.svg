@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="372" viewBox="0 0 1040 372" font-family="Arial, Microsoft YaHei, sans-serif" fill="#112c40">
+<title>DataBoat 实验结果对比</title>
+<desc>口语检索与问数通过率、迁移单次生成匹配得分。各组对照条件不同，各行独立比较。</desc>
+<rect width="1040" height="372" rx="14" fill="#f6fafb"/>
+<g text-anchor="middle" font-size="17" fill="#526879">
+<text x="380" y="30">0%</text><path d="M380 40v310" stroke="#d7e2e7"/>
+<text x="507" y="30">25%</text><path d="M507 40v310" stroke="#d7e2e7"/>
+<text x="634" y="30">50%</text><path d="M634 40v310" stroke="#d7e2e7"/>
+<text x="761" y="30">75%</text><path d="M761 40v310" stroke="#d7e2e7"/>
+<text x="888" y="30">100%</text><path d="M888 40v310" stroke="#d7e2e7"/>
+</g>
+<g transform="translate(0 48)">
+<text x="28" y="34" font-size="23" font-weight="bold">语义检索</text>
+<text x="28" y="62" font-size="17" fill="#476175">Top-3 命中率</text>
+<text x="356" y="29" font-size="18" text-anchor="end">关键词优先</text>
+<rect x="380" y="11" width="236.68" height="22" rx="3" fill="#899cb2"/>
+<text x="630.68" y="29" font-size="21" font-weight="bold" fill="#374d65">46.6%</text>
+<text x="356" y="67" font-size="18" text-anchor="end">倒数排名融合</text>
+<rect x="380" y="49" width="461.82" height="22" rx="3" fill="#05776c"/>
+<text x="855.82" y="67" font-size="21" font-weight="bold" fill="#026a60">90.9%</text>
+<path d="M26 94H1014" stroke="#cfdee4"/></g>
+<g transform="translate(0 153)">
+<text x="28" y="34" font-size="23" font-weight="bold">智能问数</text>
+<text x="28" y="62" font-size="17" fill="#476175">独立评测通过率</text>
+<text x="356" y="29" font-size="18" text-anchor="end">不使用语义库</text>
+<rect x="380" y="11" width="314.48" height="22" rx="3" fill="#899cb2"/>
+<text x="708.48" y="29" font-size="21" font-weight="bold" fill="#374d65">61.9%</text>
+<text x="356" y="67" font-size="18" text-anchor="end">使用语义库</text>
+<rect x="380" y="49" width="508.00" height="22" rx="3" fill="#05776c"/>
+<text x="902.00" y="67" font-size="21" font-weight="bold" fill="#026a60">100%</text>
+<path d="M26 94H1014" stroke="#cfdee4"/></g>
+<g transform="translate(0 258)">
+<text x="28" y="34" font-size="23" font-weight="bold">报表迁移</text>
+<text x="28" y="62" font-size="17" fill="#476175">单次生成匹配得分</text>
+<text x="356" y="29" font-size="18" text-anchor="end">不使用语义库</text>
+<rect x="380" y="11" width="178.10" height="22" rx="3" fill="#899cb2"/>
+<text x="572.10" y="29" font-size="21" font-weight="bold" fill="#374d65">35.06%</text>
+<text x="356" y="67" font-size="18" text-anchor="end">使用语义库</text>
+<rect x="380" y="49" width="242.62" height="22" rx="3" fill="#05776c"/>
+<text x="636.62" y="67" font-size="21" font-weight="bold" fill="#026a60">47.76%</text>
+</g>
+</svg>
