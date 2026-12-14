@@ -170,3 +170,7 @@ python -m core.semantics --db var/example-knowledge.sqlite retrieve --context ex
 [部署手册](deployment/README.md)提供工作台、飞书网关、只读数据来源、模型和 CPT 审核所需的配置。所有服务使用部署者自己的账号、应用、只读数据源和语义库。
 
 [数据库结构说明](docs/DATABASE_STRUCTURE.md)列出了应用表和示例数据源。本地演练结果保存在 `var/`，正式配置、凭据和审核记录存放在私有目录。
+
+---
+
+<p align="center">Copyright © 2026 DataBoat contributors</p>
