@@ -15,7 +15,7 @@
 <text x="356" y="29" font-size="18" text-anchor="end">关键词优先</text>
 <rect x="380" y="11" width="236.68" height="22" rx="3" fill="#899cb2"/>
 <text x="630.68" y="29" font-size="21" font-weight="bold" fill="#374d65">46.6%</text>
-<text x="356" y="67" font-size="18" text-anchor="end">倒数排名融合</text>
+<text x="356" y="67" font-size="18" text-anchor="end">我们的方法</text>
 <rect x="380" y="49" width="461.82" height="22" rx="3" fill="#05776c"/>
 <text x="855.82" y="67" font-size="21" font-weight="bold" fill="#026a60">90.9%</text>
 <path d="M26 94H1014" stroke="#cfdee4"/></g>
