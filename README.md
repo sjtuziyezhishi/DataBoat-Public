@@ -7,6 +7,8 @@
 
 <p align="center"><strong>An Extensible, Semantic-Powered AI Workbench for Enterprise Data Tasks</strong></p>
 
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-brightgreen.svg" alt="MIT License"></a></p>
+
 DataBoat 用一套共享语义库支持报表迁移、智能问数和 HTML 报表生成。财务和 IT 确认字段含义、计算口径和适用范围后，三个应用都可以复用这些定义。
 
 [使用手册](docs/USER_GUIDE.md) · [快速开始](#克隆后跑一遍) · [实验结果](#实验结果) · [系统架构](#系统架构) · [目录导航](#目录导航) · [数据库结构](docs/DATABASE_STRUCTURE.md) · [正式部署](deployment/README.md)
